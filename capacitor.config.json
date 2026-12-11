@@ -1,0 +1,13 @@
+{
+  "appId": "com.leittenin.spacevex",
+  "appName": "SpaceVex",
+  "webDir": "www",
+  "backgroundColor": "#05051a",
+  "android": {
+    "backgroundColor": "#05051a",
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
